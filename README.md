@@ -1,2 +1,2 @@
 # Hello
-this is the repo for my website that i use for my stuff. you can see everything that i did for it on this repo so yeah... go away now
+This isn't just a website. It's a website—to heighten pinecone IQ levels by 50000 percentile of autism. If you know, you rizz.
